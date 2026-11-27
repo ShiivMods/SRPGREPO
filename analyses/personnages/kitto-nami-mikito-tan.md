@@ -58,3 +58,17 @@ III : question de son autonomie, de la responsabilité de ses actes et de sa cap
 - Rôle exact dans la fausse mort de Kimino.
 - Nature des recherches sur les cadavres et lien avec les autres projets, sans confondre hypothèses et faits.
 - Vérifier la date de naissance de la fiche ancienne et compléter les RP intermédiaires.
+
+## Validation d'auteur — 27 novembre 2026
+
+Ces précisions priment sur les interprétations provisoires précédentes.
+
+- NA1 : Kyoko a montré à Nami ce que Masashi lui avait montré des années auparavant. La révélation précise est réservée à une prochaine discussion.
+- NA2 : Nami a disparu AVANT le Kakusei, non pendant. Kyoko représentait aussi une possibilité de fuir ses responsabilités d'Hokage. Elle admirait depuis longtemps sa capacité à suivre ses convictions et rallier les autres (« syndrome du héros », formulation de l'auteur). La nature intime de cette relation reste à approfondir, sans inventer une motivation supplémentaire.
+- NA3 : est restée cachée plusieurs années et a changé d'alias. Les changements physiques et l'apparence ordinaire des Kitto facilitent le secret. Quiconque l'a suffisamment côtoyée pourrait cependant la reconnaître. Aucun mécanisme surnaturel de dissimulation n'est établi. L'auteur prévoit de transmettre les avatars avant/après.
+- NA4 : Kyoko et l'Empereur connaissent son identité. Kohana a probablement ses doutes. Shirona pourrait facilement la comprendre, sans confirmation qu'elle le sait déjà. Eiko croit Nami morte.
+- NA5 : Tan savait que le corps présenté n'était pas celui de Kimino, mais ignorait qu'Eiko avait fabriqué le faux. Kyoko et Tan firent en sorte de se débarrasser de l'ancienne ministre des Sciences, elle-même kunoïchi spécialisée dans les arts médicaux. Ne pas supposer les modalités exactes de son éviction.
+- NA6 : regrette son ancienne existence et souhaite retrouver ses proches pour se justifier, voire les rallier à leur cause.
+- NA7 : relation avec Kyoko à approfondir avec NA1/NA2.
+- Artefact : arme spéciale remise à Nami par Shimizu à Konoha, l'un des deux artefacts ramenés au village. Taille et poids de la lame varient selon la « pureté » du porteur ; plus celui-ci est pur, plus elle est fine. Nami maniait une lame très fine, semblable à une rapière. Tan se situe dans un équilibre presque parfait : la lame a une apparence presque normale, dissimulant ainsi son caractère légendaire. Il ne s'agit PAS de l'arme remise à Miyuka. La nature exacte de la pureté, les seuils et l'origine de l'arme ne sont pas définis ici.
+- Orthographe de l'interlocuteur scientifique : Shimizu dans la validation d'auteur (anciennes notes : Shimazu).
