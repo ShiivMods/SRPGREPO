@@ -56,3 +56,14 @@ Acte III : possibilité d'une vie choisie plutôt que définie par l'utilité, l
 - Quelle est sa vision du monde à reconstruire et de l'usage du chakra ? Souhaite-t-elle restaurer Konoha ?
 - Quelle est la nature exacte de son attachement à Ichihime et sa position actuelle sur Kyoko ?
 - Quels événements entre les ans 0, 2 et 8 sont à ajouter à partir d'autres historiques ?
+
+## Validation d'auteur — 27 novembre 2026
+
+Ces précisions priment sur les interprétations provisoires précédentes.
+
+- EI1 : maladie initialement scénaristique, devenue dormante ; Eiko reste moins capable d'employer son chakra sur de longues durées. Lier la maladie au Shigaisenton et à l'artefact étudié avec Shimizu est une piste d'auteur intéressante, pas une causalité déjà fixée. L'auteur écrit Shimizu (les anciennes notes emploient parfois Shimazu : orthographe à harmoniser après vérification).
+- EI2 : comprend désormais la dangerosité de son don. Miyuka et Kimino l'ont encouragée à poursuivre sa maîtrise, justement à cause de son potentiel. Le Shigaisenton est le contrôle des UV, expliquant la capacité à provoquer des mutations cellulaires. L'une des affinités les plus puissantes de l'histoire. Ne pas en déduire de nouvelles techniques, limites ou effets sans validation. Une limite morale précise n'a pas été définie dans cette réponse.
+- EI3 : n'a pas de projet politique institutionnel déterminé. Elle sait qu'aucune situation idéale ne satisferait tout le monde et que des compromis sont nécessaires des deux côtés. Son objectif principal est la paix pour les siens.
+- EI4 : pas de rupture affective avec Kyoko. Sa sœur est presque tout ce qui lui reste ; Eiko croit Nami morte. Son émancipation concerne ses décisions et non la disparition de l'affection.
+- EI5 : Ichihime fut d'abord sa disciple. Eiko développe ensuite des sentiments amoureux dont elle n'a pas réellement conscience ; Ichihime se trouve probablement dans une situation similaire. Ne pas réduire cette relation à une filiation ou une fraternité ; la réciprocité reste probable, pas entièrement confirmée.
+- Croisement avec Nami : Tan savait que le cadavre de Kimino était faux, mais ignorait qu'Eiko en était à l'origine. Eiko ignore que Tan est Nami. Kyoko ne sacrifierait pas Eiko.
