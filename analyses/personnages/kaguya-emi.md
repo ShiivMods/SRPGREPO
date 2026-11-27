@@ -41,3 +41,14 @@ Acte III : conflit entre protection de sa famille et besoin d'agir, accomplissem
 
 ## Questions à conserver pour plus tard
 Termes de l'accord Masashi/Emi et rôle au Kakusei ; circonstances exactes de la défaite et devenir de Doryakura et des Kenketsu ; statut de Sakkaku, Asemi et Kaiya ; nature de la relique évoquée, de Kagami et du passage ; lien exact des éclipses ; ce qu'Emi sait du chakra d'or et de l'identité de son porteur ; limites de ses pouvoirs après Kakusei ; destination d'Emi et Yû et état du groupe au début du livre. Vérifier si Sayuri, Yû et Manjiro, absents de la liste initiale des 31, doivent être intégrés à l'effectif narratif.
+
+## Validation d'auteur — 27 novembre 2026
+
+Ces précisions priment sur les interprétations provisoires précédentes.
+
+- EM1 : accord avec Masashi : en échange de son aide lors du Kakusei, Emi et Sayuri retrouveraient leur liberté.
+- EM2 : Emi pense peu au passé et regarde vers l'avenir. Sa notion de culpabilité diffère de celle des individus ordinaires ; elle conserve une mentalité Kaguya. Elle ne considère pas son frère comme une bonne personne. Ne pas lui attribuer un repentir qu'elle n'a pas exprimé.
+- EM3 : Sayuri a raison de penser qu'Emi ne peut durablement se contenter d'une vie inactive (« cultiver des navets »). Sayuri a toujours tempéré ses ardeurs sans pouvoir l'empêcher de suivre ses décisions ; elle tend elle-même à suivre Emi. Le retour à l'action fait partie de la nature d'Emi, et pas seulement d'un devoir collectif.
+- EM4 : ne croit pas aux divinités au sens propre, mais à des hommes et femmes suffisamment puissants pour être assimilés à des divinités. Si Konohanasakuya existe, Emi veut la convaincre de reprendre son rôle. En cas d'échec, prendre sa place est une éventualité envisagée, pas une issue fixée. Ne pas attribuer à Emi la foi ni la connaissance d'une méthode lui permettant déjà de le faire.
+- EM5 : destination prévue : la capitale impériale, pour proposer une alliance à l'Empereur. Elle compte auparavant laisser Yû chez Shimizu, en sécurité. Il s'agit de son intention au départ, non d'une alliance conclue ni d'un trajet déjà accompli.
+- Conséquences narratives : Emi peut chercher une coopération impériale sans adhérer à l'idéologie du régime ; son projet s'inscrit naturellement dans la convergence entre guerre et menace cosmologique. L'hypothèse de remplacement de Konohanasakuya ne doit pas devenir une décision scénaristique sans validation.
