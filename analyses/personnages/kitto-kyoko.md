@@ -106,3 +106,16 @@ La troisième piste paraît particulièrement riche en tension thématique, mais
 - Chronologie de l'an 0 à l'an 6.
 - Croisement avec les fiches des autres personnages.
 - État précis au début du récit de conclusion, à déterminer avec l'auteur.
+
+## Validation d'auteur — 27 novembre 2026
+
+Ces précisions priment sur les interprétations provisoires précédentes.
+
+- KY1 : Kyoko savait que le Kakusei aurait lieu d'une manière ou d'une autre. Elle regrette son résultat, mais ne renonce pas à sa quête. Kyoko et Hattori Rin sont morts lors du Kakusei au sens où leur âme est morte. Ils survivent grâce à un éclat figé dans leur cœur appartenant à l'entité scellée. Cet éclat permet à Kyoko de régénérer son chakra plus ou moins normalement, contrairement aux autres shinobis. Peu de personnages connaissent nécessairement cette particularité.
+- KY2 : son service auprès de Borodari répond à une nécessité stratégique, sans affection pour lui. Elle savait que le Kakusei entraînerait la chute du monde ninja et que Borodari avait préparé le monde au changement.
+- KY3 : Eiko est son plus grand point faible ; elle ne la sacrifierait pas. Kohana et Nami seraient probablement également épargnées. Elle pourrait en revanche se sacrifier elle-même ou sacrifier d'autres choses au nom du bien commun (« greater good »). Ne pas transformer ces limites probables en garanties absolues.
+- KY4 : l'objectif initial se déplace à mesure qu'elle prend conscience de son ignorance, mais la finalité reste identique. Ne pas présumer qu'elle renonce à son idéal.
+- KY5 : regrette la mort de Hegi. Un flashback entre elles au Kakusei est prévu pour conclure notamment l'histoire de Hegi. La mort de Wattan fut traumatique et l'une des causes majeures de sa perte de foi en Konoha. Le retour de Wattan sous forme de morte-vivante renforce sa conviction sur le chakra. Elle respecte encore Heiwa malgré leur éloignement.
+- Caractérisation confirmée : antagoniste involontaire, transformée par sa volonté de bien faire. La jeune Kyoko maladroite et aimante existe toujours en elle. Eiko est sa faiblesse majeure. Comparaison humoristique d'auteur : Anakin Skywalker (analogie, non modèle canonique).
+- Puissance : prédispositions physiques, entraînement et expérience, non affinité unique. Élève de Heiwa, Kimino puis Masashi ; Borodari a probablement aussi renforcé son escrime (à conserver comme probabilité). Elle compte parmi les shinobis les plus puissants de son époque. Son avantage énergétique post-Kakusei est distinct de la maîtrise acquise par l'entraînement.
+- À approfondir : ce que Masashi lui a montré, nature exacte de l'entité et de ses éclats, événements du Kakusei, flashback avec Hegi. Ne pas inventer les mécanismes de la mort de l'âme ou les conséquences d'un retrait de l'éclat.
