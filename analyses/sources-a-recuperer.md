@@ -1,6 +1,6 @@
 # Sources à récupérer : effectif actif
 
-Mise à jour : 2 décembre 2026. Fusion des trois ZIP transmis : 38 pages, 13 historiques complets, 379 entrées et 361 sujets distincts (dédoublonnage par identifiant de sujet). Pagination vérifiée dans le HTML. Trois personnages complémentaires prioritaires ajoutés : Hattori Rin, Hattori Chizue et Sekken Kano. Les deux premiers historiques sont accessibles en ligne ; le troisième reste bloqué. La vérification individuelle des RP est reportée jusqu'à la fin de la collecte, conformément à la demande de l'utilisateur.
+Mise à jour : 2 décembre 2026. Fusion vérifiée des quatre ZIP : 40 pages, 14 historiques complets, 394 entrées et 368 sujets distincts. Rin et Chizue ajoutent 27 entrées recensées antérieurement en ligne, dont les identifiants restent à rapprocher. 16 historiques prioritaires recensés. Le premier lot de tests individuels a débuté : [RP à récupérer, contrôles d'accès](rp-a-recuperer.md).
 
 ## Historiques : état de collecte
 
@@ -450,9 +450,9 @@ Liens directs issus des entrées HTML, ramenés à la première page du sujet. T
 |---|---|---|---|---:|
 | Hattori Rin | [Profil](https://shinobi-rpg.ovh/profil/358/Hattori_Rin) | [Page 1](https://shinobi-rpg.ovh/topics/358), [page 2](https://shinobi-rpg.ovh/topics/358/2) | 2/2 (web) | 21 |
 | Hattori Chizue | [Profil](https://shinobi-rpg.ovh/profil-1263) | [Historique](https://shinobi-rpg.ovh/topics/1263) | 1/1 (web) | 6 |
-| Sekken Kano | [Profil](https://shinobi-rpg.ovh/profil/1542/Sekken_Kano) | [Historique à récupérer](https://shinobi-rpg.ovh/topics/1542) | Inconnu | ? |
+| Sekken Kano | [Profil](https://shinobi-rpg.ovh/profil/1542/Sekken_Kano) | [Historique](https://shinobi-rpg.ovh/topics/1542) | 2/2 (ZIP) | 15 |
 
-Le nom exact et l'identifiant de Sekken Kano sont confirmés par les liens de profil des HTML de Sekken Shōnin. Ne pas le confondre avec Chikara Kano (493). Le profil et l'index de Sekken Kano ont échoué avec et sans www. L'utilisateur doit seulement transmettre cet historique complet (toutes ses pages) avant le test des RP individuels.
+Le nom exact et l'identifiant de Sekken Kano sont confirmés par son propre historique HTML. Ne pas le confondre avec Chikara Kano (493). Le ZIP contient 15 sujets, dont 8 déjà recensés chez d'autres personnages. Le profil n'est pas fourni. Les index Rin et Chizue, recensés lors de la collecte précédente, ne sont pas accessibles lors du nouveau contrôle.
 
 ### Hattori Rin : titres recensés (21)
 
@@ -490,7 +490,25 @@ Index page 2 :
 - An -5 : On ne choisit pas sa famille.
 - An -5 : Petite visite
 
-Les 27 entrées de Rin et Chizue ne sont pas ajoutées au total dédoublonné des 361 sujets avant rapprochement de leurs identifiants. Elles incluent au moins un sujet commun. Les RP individuels n'ont pas été relus lors de cette collecte.
+Les 27 entrées de Rin et Chizue ne sont pas ajoutées au total dédoublonné des 368 sujets avant rapprochement de leurs identifiants. Elles incluent au moins un sujet commun. Les RP individuels n'ont pas été relus lors de cette collecte.
+
+### Sekken Kano (15 RP, index complet)
+
+- [An 1 : Après l'apocalypse](https://shinobi-rpg.ovh/3644/p1/apres-l-apocalypse.html)
+- [An 0 : La silhouette de l'homme au sabre](https://shinobi-rpg.ovh/3552/p1/la-silhouette-de-l-homme-au-sabre.html)
+- [An 0 : Vestige d'un monde](https://shinobi-rpg.ovh/3570/p1/vestige-d-un-monde.html)
+- [An 0 : Awa Heiwa, La terre promise](https://shinobi-rpg.ovh/3503/p1/awa-heiwa-la-terre-promise.html)
+- [An -2 : Rumeurs engageantes](https://shinobi-rpg.ovh/3488/p1/rumeurs-engageantes.html)
+- [An -2 : Apprentissage en altitude](https://shinobi-rpg.ovh/3476/p1/apprentissage-en-altitude.html)
+- [An -2 : Rencontre salvatrice](https://shinobi-rpg.ovh/3321/p1/rencontre-salvatrice.html)
+- [An -1 : L'Exode Sekken](https://shinobi-rpg.ovh/3443/p1/l-exode-sekken.html)
+- [An -1 : Vers un nouveau départ](https://shinobi-rpg.ovh/3389/p1/vers-un-nouveau-depart.html)
+- [An -1 : Invitation au voyage](https://shinobi-rpg.ovh/3360/p1/invitation-au-voyage.html)
+- [An -1 : Renaissance](https://shinobi-rpg.ovh/3352/p1/renaissance.html)
+- [An -1 : Désolation ?](https://shinobi-rpg.ovh/3350/p1/desolation.html)
+- [An -1 : Un périple aux milles surprises](https://shinobi-rpg.ovh/3338/p1/un-periple-aux-milles-surprises.html)
+- [An -3 : Une ferme plus isolée que les autres](https://shinobi-rpg.ovh/3223/p1/une-ferme-plus-isolee-que-les-autres.html)
+- [An -4 : Vivre dans la peur](https://shinobi-rpg.ovh/3210/p1/vivre-dans-la-peur.html)
 
 ## RP bloqués lors de la tentative précédente (à retester après inventaire)
 
