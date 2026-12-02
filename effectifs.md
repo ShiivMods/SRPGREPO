@@ -14,7 +14,7 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 | Personnages complémentaires prioritaires | 0 | 3 | 3 |
 | Autres personnages mentionnés à étudier (hors effectif actif) | 0 | 174 | 174 |
 
-**23 analyses individuelles archivées ; 25 personnages étudiés en comptant les deux études non archivées.** Parmi les 13 actifs encore en attente : 8 études partielles et 5 dossiers à approfondir. Les 13 historiques de ces personnages sont désormais complets ; les RP restent à consulter. [Liste des sources à récupérer](analyses/sources-a-recuperer.md). Ces fiches ne sont pas comptées comme analyses achevées. Une analyse archivée peut rester provisoire ou partielle : les limites sont précisées dans les fichiers liés.
+**23 analyses individuelles archivées ; 25 personnages étudiés en comptant les deux études non archivées.** Parmi les 13 actifs encore en attente : 8 études partielles et 5 dossiers à approfondir. Les 13 historiques de ces personnages et ceux des trois complémentaires prioritaires sont recensés ; les RP restent à consulter. [Premier lot de RP bloqués](analyses/rp-a-recuperer.md). [Liste des sources à récupérer](analyses/sources-a-recuperer.md). Ces fiches ne sont pas comptées comme analyses achevées. Une analyse archivée peut rester provisoire ou partielle : les limites sont précisées dans les fichiers liés.
 
 ## 1. Personnages déjà analysés
 
@@ -102,7 +102,7 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 
 - [ ] Hattori Rin ([historique complet](https://shinobi-rpg.ovh/topics/358))
 - [ ] Hattori Chizue ([historique complet](https://shinobi-rpg.ovh/topics/1263))
-- [ ] Sekken Kano ([historique à récupérer](https://shinobi-rpg.ovh/topics/1542))
+- [ ] Sekken Kano ([historique complet](https://shinobi-rpg.ovh/topics/1542), 15 RP)
 
 Ces trois personnages s'ajoutent à la priorité d'étude, sans modifier l'effectif actif initial. Hidemi, Gokoro, Gekido, Kazami et le Prince restent dans les études complémentaires ultérieures ; ne pas les promouvoir à la priorité actuelle.
 
