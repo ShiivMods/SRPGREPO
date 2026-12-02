@@ -11,9 +11,10 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 | Effectif actif initial | 18 | 13 | 31 |
 | Personnages hors effectif initial avec analyse archivée | 5 | | 5 |
 | Personnages étudiés en conversation, non archivés | 2 | | 2 |
-| Personnages mentionnés à étudier (hors effectif actif) | 0 | 177 | 177 |
+| Personnages complémentaires prioritaires | 0 | 3 | 3 |
+| Autres personnages mentionnés à étudier (hors effectif actif) | 0 | 174 | 174 |
 
-**23 analyses individuelles archivées ; 25 personnages étudiés en comptant les deux études non archivées.** Parmi les 13 actifs encore en attente : 8 études partielles, 2 dossiers documentaires insuffisants et 3 sources bloquées. [Liste des sources à récupérer](analyses/sources-a-recuperer.md). Ces fiches ne sont pas comptées comme analyses achevées. Une analyse archivée peut rester provisoire ou partielle : les limites sont précisées dans les fichiers liés.
+**23 analyses individuelles archivées ; 25 personnages étudiés en comptant les deux études non archivées.** Parmi les 13 actifs encore en attente : 8 études partielles et 5 dossiers à approfondir. Les 13 historiques de ces personnages sont désormais complets ; les RP restent à consulter. [Liste des sources à récupérer](analyses/sources-a-recuperer.md). Ces fiches ne sont pas comptées comme analyses achevées. Une analyse archivée peut rester provisoire ou partielle : les limites sont précisées dans les fichiers liés.
 
 ## 1. Personnages déjà analysés
 
@@ -88,14 +89,22 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 #### Civils
 
 - [ ] [Kirishitan Tomohiko / Kuromoku Tomohiko](analyses/en-cours/kirishitan-tomohiko.md) : étude partielle
-- [ ] [Kaguya Yasuke](analyses/en-cours/kaguya-yasuke.md) : sources bloquées
+- [ ] [Kaguya Yasuke](analyses/en-cours/kaguya-yasuke.md) : historique complet, RP à consulter
 - [ ] [Kitto Kotaro](analyses/en-cours/kitto-kotaro.md) : étude partielle
-- [ ] [Uzumaki Akuma](analyses/en-cours/uzumaki-akuma.md) : sources bloquées
-- [ ] [Miwaku Fuu](analyses/en-cours/miwaku-fuu.md) : sources bloquées
-- [ ] [Sekken Shōnin](analyses/en-cours/sekken-shonin.md) : documentation insuffisante
-- [ ] [Shinayaka Junko](analyses/en-cours/shinayaka-junko.md) : documentation insuffisante
+- [ ] [Uzumaki Akuma](analyses/en-cours/uzumaki-akuma.md) : historique complet, RP à consulter
+- [ ] [Miwaku Fuu](analyses/en-cours/miwaku-fuu.md) : historique complet, RP à consulter
+- [ ] [Sekken Shōnin](analyses/en-cours/sekken-shonin.md) : historique complet, RP à consulter
+- [ ] [Shinayaka Junko](analyses/en-cours/shinayaka-junko.md) : historique complet, RP à consulter
 
 ### B. Personnages mentionnés dans les RP et analyses (hors effectif actif)
+
+#### Complémentaires prioritaires (3)
+
+- [ ] Hattori Rin ([historique complet](https://shinobi-rpg.ovh/topics/358))
+- [ ] Hattori Chizue ([historique complet](https://shinobi-rpg.ovh/topics/1263))
+- [ ] Sekken Kano ([historique à récupérer](https://shinobi-rpg.ovh/topics/1542))
+
+Ces trois personnages s'ajoutent à la priorité d'étude, sans modifier l'effectif actif initial. Hidemi, Gokoro, Gekido, Kazami et le Prince restent dans les études complémentaires ultérieures ; ne pas les promouvoir à la priorité actuelle.
 
 Recensement initial des personnages nommés dans les 18 analyses archivées et quelques études complémentaires déjà discutées. Les groupes ci-dessous correspondent à une analyse de référence où le personnage apparaît, et non à sa faction ou à son importance. Un nom n'apparaît qu'une fois ; les personnages actifs et déjà étudiés sont exclus. Les prénoms isolés sont conservés lorsqu'un nom complet n'est pas établi. Les titres ou entités individualisées sont conservés lorsqu'ils font l'objet d'une intrigue ; les objets, techniques, lieux, clans collectifs et personnages anonymes sans intrigue propre sont exclus. Des homonymies et identités restent à vérifier avant toute étude. Ce registre ne garantit pas l'exhaustivité de tous les RP originaux non relus.
 
@@ -183,8 +192,6 @@ Recensement initial des personnages nommés dans les 18 analyses archivées et q
 - [ ] Asae
 - [ ] Reiko
 - [ ] Hao
-- [ ] Hattori Rin
-- [ ] Hattori Chizue
 - [ ] Hattori Hidemi
 - [ ] Uzumaki Kara
 - [ ] Konton
@@ -268,7 +275,6 @@ Recensement initial des personnages nommés dans les 18 analyses archivées et q
 - [ ] Ash
 - [ ] Seika
 - [ ] Sannae
-- [ ] Kano
 
 #### Mentions dans l'analyse de Nami
 
