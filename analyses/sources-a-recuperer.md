@@ -1,32 +1,32 @@
 # Sources à récupérer : effectif actif
 
-Mise à jour : 2 décembre 2026. L'utilisateur a fourni les quatre identifiants manquants et un ZIP contenant neuf premières pages d'historique (97 entrées, 92 RP distincts). Ne pas reprendre les RP individuels avant d'avoir complété les historiques, conformément à sa demande. Un index ne vaut pas lecture intégrale d'un RP.
+Mise à jour : 2 décembre 2026. Fusion des deux ZIP transmis : 33 pages, 9 historiques complets, 337 entrées et 323 sujets distincts (dédoublonnage par identifiant de sujet). Pagination vérifiée dans le HTML, indépendamment des noms des fichiers. Les quatre derniers index ont été retestés avec et sans www, sans succès. Ne pas reprendre les RP individuels avant d'avoir complété les historiques, conformément à la demande de l'utilisateur.
 
 ## Historiques : état de collecte
 
-| Personnage | Profil | Pages récupérées | Pages restantes |
-|---|---|---|---|
-| Chikara Shirona | [Profil](https://shinobi-rpg.ovh/profil-846) | 1/3 | [2](https://shinobi-rpg.ovh/topics/846/2), [3](https://shinobi-rpg.ovh/topics/846/3) |
-| Gaikotsu Mai | [Profil](https://shinobi-rpg.ovh/profil-1206) | 1/5 | [2](https://shinobi-rpg.ovh/topics/1206/2), [3](https://shinobi-rpg.ovh/topics/1206/3), [4](https://shinobi-rpg.ovh/topics/1206/4), [5](https://shinobi-rpg.ovh/topics/1206/5) |
-| Kaguya Inoiya | [Profil](https://shinobi-rpg.ovh/profil-629) | 1/3 | [2](https://shinobi-rpg.ovh/topics/629/2), [3](https://shinobi-rpg.ovh/topics/629/3) |
-| Chikara Seishiro | [Profil](https://shinobi-rpg.ovh/profil-285) | 1/4 | [2](https://shinobi-rpg.ovh/topics/285/2), [3](https://shinobi-rpg.ovh/topics/285/3), [4](https://shinobi-rpg.ovh/topics/285/4) |
-| Miwaku Soshi | [Profil](https://shinobi-rpg.ovh/profil-833) | 1/4 | [2](https://shinobi-rpg.ovh/topics/833/2), [3](https://shinobi-rpg.ovh/topics/833/3), [4](https://shinobi-rpg.ovh/topics/833/4) |
-| Hattori Haru | [Profil](https://shinobi-rpg.ovh/profil-1792) | 1/1 | Complet |
-| Kuromoku Tomohiko | [Profil](https://shinobi-rpg.ovh/profil-409) | 1/3 | [2](https://shinobi-rpg.ovh/topics/409/2), [3](https://shinobi-rpg.ovh/topics/409/3) |
-| Kitto Kotaro | [Profil](https://shinobi-rpg.ovh/profil-152) | 1/7 | [2](https://shinobi-rpg.ovh/topics/152/2), [3](https://shinobi-rpg.ovh/topics/152/3), [4](https://shinobi-rpg.ovh/topics/152/4), [5](https://shinobi-rpg.ovh/topics/152/5), [6](https://shinobi-rpg.ovh/topics/152/6), [7](https://shinobi-rpg.ovh/topics/152/7) |
-| Sekken Shōnin | [Profil](https://shinobi-rpg.ovh/profil-1363) | 1/3 | [2](https://shinobi-rpg.ovh/topics/1363/2), [3](https://shinobi-rpg.ovh/topics/1363/3) |
-| Kaguya Yasuke | [Profil](https://shinobi-rpg.ovh/profil-1492) | Aucune | [Page 1](https://shinobi-rpg.ovh/topics/1492) (pagination inconnue) |
-| Uzumaki Akuma | [Profil](https://shinobi-rpg.ovh/profil-1005) | Aucune | [Page 1](https://shinobi-rpg.ovh/topics/1005) (pagination inconnue) |
-| Miwaku Fuu | [Profil](https://shinobi-rpg.ovh/profil-1498) | Aucune | [Page 1](https://shinobi-rpg.ovh/topics/1498) (pagination inconnue) |
-| Shinayaka Junko | [Profil](https://shinobi-rpg.ovh/profil-1440) | Aucune | [Page 1](https://shinobi-rpg.ovh/topics/1440) (pagination inconnue) |
+| Personnage | Profil | Pages récupérées | RP | Pages restantes |
+|---|---|---|---:|---|
+| Chikara Shirona | [Profil](https://shinobi-rpg.ovh/profil-846) | 3/3 | 32 | Complet |
+| Gaikotsu Mai | [Profil](https://shinobi-rpg.ovh/profil-1206) | 5/5 | 56 | Complet |
+| Kaguya Inoiya | [Profil](https://shinobi-rpg.ovh/profil-629) | 3/3 | 25 | Complet |
+| Chikara Seishiro | [Profil](https://shinobi-rpg.ovh/profil-285) | 4/4 | 43 | Complet |
+| Miwaku Soshi | [Profil](https://shinobi-rpg.ovh/profil-833) | 4/4 | 41 | Complet |
+| Hattori Haru | [Profil](https://shinobi-rpg.ovh/profil-1792) | 1/1 | 1 | Complet |
+| Kuromoku Tomohiko | [Profil](https://shinobi-rpg.ovh/profil-409) | 3/3 | 31 | Complet |
+| Kitto Kotaro | [Profil](https://shinobi-rpg.ovh/profil-152) | 7/7 | 80 | Complet |
+| Sekken Shōnin | [Profil](https://shinobi-rpg.ovh/profil-1363) | 3/3 | 28 | Complet |
+| Kaguya Yasuke | [Profil](https://shinobi-rpg.ovh/profil-1492) | Aucune | ? | [Page 1](https://shinobi-rpg.ovh/topics/1492) puis pagination à vérifier |
+| Uzumaki Akuma | [Profil](https://shinobi-rpg.ovh/profil-1005) | Aucune | ? | [Page 1](https://shinobi-rpg.ovh/topics/1005) puis pagination à vérifier |
+| Miwaku Fuu | [Profil](https://shinobi-rpg.ovh/profil-1498) | Aucune | ? | [Page 1](https://shinobi-rpg.ovh/topics/1498) puis pagination à vérifier |
+| Shinayaka Junko | [Profil](https://shinobi-rpg.ovh/profil-1440) | Aucune | ? | [Page 1](https://shinobi-rpg.ovh/topics/1440) puis pagination à vérifier |
 
-24 pages supplémentaires identifiées pour les huit index incomplets ; quatre autres index à récupérer avec pagination encore inconnue. Les premières pages de ces quatre index restent bloquées avec et sans www ; la page 2 des huit index incomplets reste bloquée avec www. Les profils n'ont pas été fournis en HTML. Ne pas considérer les quatre nouveaux profils comme consultés : seuls leurs liens sont fournis.
+Les profils HTML ne sont pas inclus dans les deux ZIP. Les quatre historiques restants ont une pagination inconnue. Les 323 RP recensés ne sont pas une liste de RP bloqués : leur accessibilité doit être testée après collecte complète.
 
-## Inventaire provisoire extrait du ZIP
+## Inventaire des neuf historiques complets
 
-Liens directs issus des entrées des historiques (sans ancre de dernier message). Les intitulés ci-dessous reprennent les slugs d'URL, et les sujets communs figurent dans chaque historique concerné. Aucun test individuel supplémentaire à ce stade.
+Liens directs issus des entrées HTML, ramenés à la première page du sujet. Titres représentés par les slugs. Les sujets communs figurent dans chaque historique concerné. Aucun test individuel supplémentaire à ce stade.
 
-### Chikara Shirona
+### Chikara Shirona (32 RP)
 
 - [3596 : les-dures-lois-de-l-empire](https://shinobi-rpg.ovh/3596/p1/les-dures-lois-de-l-empire.html)
 - [3618 : la-chasse-au-papillon](https://shinobi-rpg.ovh/3618/p1/la-chasse-au-papillon.html)
@@ -40,8 +40,28 @@ Liens directs issus des entrées des historiques (sans ancre de dernier message)
 - [2593 : convocation-tant-attendu](https://shinobi-rpg.ovh/2593/p1/convocation-tant-attendu.html)
 - [2393 : grand-depart](https://shinobi-rpg.ovh/2393/p1/grand-depart.html)
 - [2243 : le-regard-ecarlate](https://shinobi-rpg.ovh/2243/p1/le-regard-ecarlate.html)
+- [2320 : droit-de-passe](https://shinobi-rpg.ovh/2320/p1/droit-de-passe.html)
+- [2230 : en-attente-avec-soi-meme](https://shinobi-rpg.ovh/2230/p1/en-attente-avec-soi-meme.html)
+- [2242 : une-punition-meritee](https://shinobi-rpg.ovh/2242/p1/une-punition-meritee.html)
+- [2142 : un-choix](https://shinobi-rpg.ovh/2142/p1/un-choix.html)
+- [2049 : la-fete-est-fini](https://shinobi-rpg.ovh/2049/p1/la-fete-est-fini.html)
+- [2026 : une-main-de-fer-dans-un-gant-de-velours](https://shinobi-rpg.ovh/2026/p1/une-main-de-fer-dans-un-gant-de-velours.html)
+- [2032 : reunion-sensei-et-eleves](https://shinobi-rpg.ovh/2032/p1/reunion-sensei-et-eleves.html)
+- [2021 : kirishitandono](https://shinobi-rpg.ovh/2021/p1/kirishitandono.html)
+- [2030 : l-avenir-de-konoha](https://shinobi-rpg.ovh/2030/p1/l-avenir-de-konoha.html)
+- [2009 : opposition-politique](https://shinobi-rpg.ovh/2009/p1/opposition-politique.html)
+- [1626 : les-maitres-des-ombres-de-konoha](https://shinobi-rpg.ovh/1626/p1/les-maitres-des-ombres-de-konoha.html)
+- [1660 : les-trois-soeurs](https://shinobi-rpg.ovh/1660/p1/les-trois-soeurs.html)
+- [1632 : funerailles-royales](https://shinobi-rpg.ovh/1632/p1/funerailles-royales.html)
+- [1519 : apaiser-les-tensions](https://shinobi-rpg.ovh/1519/p1/apaiser-les-tensions.html)
+- [1566 : un-nouveau-souffre-douleur](https://shinobi-rpg.ovh/1566/p1/un-nouveau-souffre-douleur.html)
+- [1515 : etre-sur-ses-gardes](https://shinobi-rpg.ovh/1515/p1/etre-sur-ses-gardes.html)
+- [1533 : faire-ses-preuves](https://shinobi-rpg.ovh/1533/p1/faire-ses-preuves.html)
+- [1532 : guerilla-pourparler-part-1](https://shinobi-rpg.ovh/1532/p1/guerilla-pourparler-part-1.html)
+- [1434 : justice-pour-konoha](https://shinobi-rpg.ovh/1434/p1/justice-pour-konoha.html)
+- [1442 : la-belle-et-le-rouquin](https://shinobi-rpg.ovh/1442/p1/la-belle-et-le-rouquin.html)
 
-### Gaikotsu Mai
+### Gaikotsu Mai (56 RP)
 
 - [3649 : le-retour-a-la-capitale-sous-tension](https://shinobi-rpg.ovh/3649/p1/le-retour-a-la-capitale-sous-tension.html)
 - [3623 : crepuscule-sur-les-rails](https://shinobi-rpg.ovh/3623/p1/crepuscule-sur-les-rails.html)
@@ -55,8 +75,52 @@ Liens directs issus des entrées des historiques (sans ancre de dernier message)
 - [3315 : un-sentiment-d-insecurite](https://shinobi-rpg.ovh/3315/p1/un-sentiment-d-insecurite.html)
 - [3207 : un-pas-de-plus-vers-les-morts](https://shinobi-rpg.ovh/3207/p1/un-pas-de-plus-vers-les-morts.html)
 - [3127 : iv-viser-juste](https://shinobi-rpg.ovh/3127/p1/iv-viser-juste.html)
+- [3107 : comme-une-impression-de-deja-vu](https://shinobi-rpg.ovh/3107/p1/comme-une-impression-de-deja-vu.html)
+- [2971 : confidence-a-une-amie](https://shinobi-rpg.ovh/2971/p1/confidence-a-une-amie.html)
+- [3111 : hommage-de-fetes](https://shinobi-rpg.ovh/3111/p1/hommage-de-fetes.html)
+- [2995 : des-secrets-dissemines](https://shinobi-rpg.ovh/2995/p1/des-secrets-dissemines.html)
+- [3036 : douce-nuit](https://shinobi-rpg.ovh/3036/p1/douce-nuit.html)
+- [3007 : des-indices-a-trouver](https://shinobi-rpg.ovh/3007/p1/des-indices-a-trouver.html)
+- [2809 : histoires-et-legendes](https://shinobi-rpg.ovh/2809/p1/histoires-et-legendes.html)
+- [2902 : sur-les-traces-de-salomon](https://shinobi-rpg.ovh/2902/p1/sur-les-traces-de-salomon.html)
+- [2898 : aux-grands-maux-les-grands-remedes](https://shinobi-rpg.ovh/2898/p1/aux-grands-maux-les-grands-remedes.html)
+- [2767 : une-equipe-vreument](https://shinobi-rpg.ovh/2767/p1/une-equipe-vreument.html)
+- [2818 : sauver-ou-perir](https://shinobi-rpg.ovh/2818/p1/sauver-ou-perir.html)
+- [2675 : retour-parmi-les-vivants-et-les-ramens](https://shinobi-rpg.ovh/2675/p1/retour-parmi-les-vivants-et-les-ramens.html)
+- [2793 : au-feu-sa-mere](https://shinobi-rpg.ovh/2793/p1/au-feu-sa-mere.html)
+- [2759 : un-avenir-radieux](https://shinobi-rpg.ovh/2759/p1/un-avenir-radieux.html)
+- [2709 : entre-fille](https://shinobi-rpg.ovh/2709/p1/entre-fille.html)
+- [2707 : rencontre-oui-mais-prevue-cette-fois-2](https://shinobi-rpg.ovh/2707/p1/rencontre-oui-mais-prevue-cette-fois-2.html)
+- [2692 : recueillement-et-rencontre](https://shinobi-rpg.ovh/2692/p1/recueillement-et-rencontre.html)
+- [2644 : une-rupture-pas-facile-a-digerer](https://shinobi-rpg.ovh/2644/p1/une-rupture-pas-facile-a-digerer.html)
+- [2680 : rencontre-oui-mais-prevue-cette-fois](https://shinobi-rpg.ovh/2680/p1/rencontre-oui-mais-prevue-cette-fois.html)
+- [2546 : book-and-cook](https://shinobi-rpg.ovh/2546/p1/book-and-cook.html)
+- [2590 : une-urgence-pas-trop-urgente](https://shinobi-rpg.ovh/2590/p1/une-urgence-pas-trop-urgente.html)
+- [2422 : a-la-chasse-aux-nyankees](https://shinobi-rpg.ovh/2422/p1/a-la-chasse-aux-nyankees.html)
+- [2604 : douloureuse-adolescence](https://shinobi-rpg.ovh/2604/p1/douloureuse-adolescence.html)
+- [2527 : marathon-ninja-rp-solo-libre](https://shinobi-rpg.ovh/2527/p1/marathon-ninja-rp-solo-libre.html)
+- [2513 : oh-tiens-mais-ca-faisait-longtemps](https://shinobi-rpg.ovh/2513/p1/oh-tiens-mais-ca-faisait-longtemps.html)
+- [2114 : heurter-pour-papoter](https://shinobi-rpg.ovh/2114/p1/heurter-pour-papoter.html)
+- [2416 : une-discussion-rassurante](https://shinobi-rpg.ovh/2416/p1/une-discussion-rassurante.html)
+- [2470 : defense-legitime](https://shinobi-rpg.ovh/2470/p1/defense-legitime.html)
+- [2450 : un-moment-entre-cousins](https://shinobi-rpg.ovh/2450/p1/un-moment-entre-cousins.html)
+- [2434 : moment-de-solitude](https://shinobi-rpg.ovh/2434/p1/moment-de-solitude.html)
+- [2344 : une-heureuse-retrouvaille](https://shinobi-rpg.ovh/2344/p1/une-heureuse-retrouvaille.html)
+- [2369 : a-la-decouverte-aux-metiers](https://shinobi-rpg.ovh/2369/p1/a-la-decouverte-aux-metiers.html)
+- [2189 : itadakimasu](https://shinobi-rpg.ovh/2189/p1/itadakimasu.html)
+- [2269 : entrainement-sans-entrain](https://shinobi-rpg.ovh/2269/p1/entrainement-sans-entrain.html)
+- [2319 : lancer-l-alerte](https://shinobi-rpg.ovh/2319/p1/lancer-l-alerte.html)
+- [2310 : une-jolie-pensee-pour-les-malades](https://shinobi-rpg.ovh/2310/p1/une-jolie-pensee-pour-les-malades.html)
+- [2255 : les-opposees-2](https://shinobi-rpg.ovh/2255/p1/les-opposees-2.html)
+- [2134 : une-audience-grandiose](https://shinobi-rpg.ovh/2134/p1/une-audience-grandiose.html)
+- [2131 : le-chat-de-la-mere-michelle](https://shinobi-rpg.ovh/2131/p1/le-chat-de-la-mere-michelle.html)
+- [2245 : un-lieu-inapproprie](https://shinobi-rpg.ovh/2245/p1/un-lieu-inapproprie.html)
+- [2246 : sieste-post-meridienne](https://shinobi-rpg.ovh/2246/p1/sieste-post-meridienne.html)
+- [2212 : dans-le-mille](https://shinobi-rpg.ovh/2212/p1/dans-le-mille.html)
+- [2228 : les-opposees](https://shinobi-rpg.ovh/2228/p1/les-opposees.html)
+- [2112 : une-etrange-melodie-fini](https://shinobi-rpg.ovh/2112/p1/une-etrange-melodie-fini.html)
 
-### Kaguya Inoiya
+### Kaguya Inoiya (25 RP)
 
 - [3663 : sur-la-piste-de-daiki](https://shinobi-rpg.ovh/3663/p1/sur-la-piste-de-daiki.html)
 - [3623 : crepuscule-sur-les-rails](https://shinobi-rpg.ovh/3623/p1/crepuscule-sur-les-rails.html)
@@ -70,8 +134,21 @@ Liens directs issus des entrées des historiques (sans ancre de dernier message)
 - [2004 : recolte-des-denrees](https://shinobi-rpg.ovh/2004/p1/recolte-des-denrees.html)
 - [1671 : une-nouvelle-annee-academique](https://shinobi-rpg.ovh/1671/p1/une-nouvelle-annee-academique.html)
 - [1571 : notre-place](https://shinobi-rpg.ovh/1571/p1/notre-place.html)
+- [1498 : re-decouverte-d-un-clan](https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html)
+- [1382 : une-bataille-en-approche](https://shinobi-rpg.ovh/1382/p1/une-bataille-en-approche.html)
+- [1233 : la-guerre](https://shinobi-rpg.ovh/1233/p1/la-guerre.html)
+- [1330 : le-ponton-du-troisieme-lac](https://shinobi-rpg.ovh/1330/p1/le-ponton-du-troisieme-lac.html)
+- [1353 : deux-soeurs-deux-mentalites](https://shinobi-rpg.ovh/1353/p1/deux-soeurs-deux-mentalites.html)
+- [1277 : les-3-lacs-d-emeraude](https://shinobi-rpg.ovh/1277/p1/les-3-lacs-d-emeraude.html)
+- [1281 : le-debut-d-une-nouvelle-ere](https://shinobi-rpg.ovh/1281/p1/le-debut-d-une-nouvelle-ere.html)
+- [1267 : le-retour](https://shinobi-rpg.ovh/1267/p1/le-retour.html)
+- [1258 : en-cavale](https://shinobi-rpg.ovh/1258/p1/en-cavale.html)
+- [1250 : nouveau-depart](https://shinobi-rpg.ovh/1250/p1/nouveau-depart.html)
+- [1234 : grandir-trop-vite](https://shinobi-rpg.ovh/1234/p1/grandir-trop-vite.html)
+- [1232 : singeresse-escapade](https://shinobi-rpg.ovh/1232/p1/singeresse-escapade.html)
+- [1237 : un-repos-sans-ivresse](https://shinobi-rpg.ovh/1237/p1/un-repos-sans-ivresse.html)
 
-### Chikara Seishiro
+### Chikara Seishiro (43 RP)
 
 - [3660 : une-reussite-sans-victoire](https://shinobi-rpg.ovh/3660/p1/une-reussite-sans-victoire.html)
 - [3623 : crepuscule-sur-les-rails](https://shinobi-rpg.ovh/3623/p1/crepuscule-sur-les-rails.html)
@@ -85,8 +162,39 @@ Liens directs issus des entrées des historiques (sans ancre de dernier message)
 - [3068 : rapport-genant](https://shinobi-rpg.ovh/3068/p1/rapport-genant.html)
 - [2814 : une-journee-avec-dai-2](https://shinobi-rpg.ovh/2814/p1/une-journee-avec-dai-2.html)
 - [2717 : une-journee-avec-dai](https://shinobi-rpg.ovh/2717/p1/une-journee-avec-dai.html)
+- [2775 : jouons-au-policier](https://shinobi-rpg.ovh/2775/p1/jouons-au-policier.html)
+- [2692 : recueillement-et-rencontre](https://shinobi-rpg.ovh/2692/p1/recueillement-et-rencontre.html)
+- [2664 : petite-mise-au-point](https://shinobi-rpg.ovh/2664/p1/petite-mise-au-point.html)
+- [2371 : dommage-pour-la-grasse-matinee](https://shinobi-rpg.ovh/2371/p1/dommage-pour-la-grasse-matinee.html)
+- [2527 : marathon-ninja-rp-solo-libre](https://shinobi-rpg.ovh/2527/p1/marathon-ninja-rp-solo-libre.html)
+- [1956 : c-est-la-fete-a-l-asperge](https://shinobi-rpg.ovh/1956/p1/c-est-la-fete-a-l-asperge.html)
+- [1698 : nostalgie-alcoolisee](https://shinobi-rpg.ovh/1698/p1/nostalgie-alcoolisee.html)
+- [2128 : retour-en-fanfare](https://shinobi-rpg.ovh/2128/p1/retour-en-fanfare.html)
+- [2076 : retour-au-bercail](https://shinobi-rpg.ovh/2076/p1/retour-au-bercail.html)
+- [2018 : la-fin-du-transfert](https://shinobi-rpg.ovh/2018/p1/la-fin-du-transfert.html)
+- [1468 : les-mini-justiciers-a-la-rescousse](https://shinobi-rpg.ovh/1468/p1/les-mini-justiciers-a-la-rescousse.html)
+- [1808 : village-sans-ame](https://shinobi-rpg.ovh/1808/p1/village-sans-ame.html)
+- [1787 : une-mission-pleine-de-plaines](https://shinobi-rpg.ovh/1787/p1/une-mission-pleine-de-plaines.html)
+- [1748 : mission-en-terre-hostile](https://shinobi-rpg.ovh/1748/p1/mission-en-terre-hostile.html)
+- [1735 : transfert-de-prisonnier](https://shinobi-rpg.ovh/1735/p1/transfert-de-prisonnier.html)
+- [1450 : tenir-parole](https://shinobi-rpg.ovh/1450/p1/tenir-parole.html)
+- [1434 : justice-pour-konoha](https://shinobi-rpg.ovh/1434/p1/justice-pour-konoha.html)
+- [1445 : fb-entre-cousin](https://shinobi-rpg.ovh/1445/p1/fb-entre-cousin.html)
+- [1362 : confrontation-morbide](https://shinobi-rpg.ovh/1362/p1/confrontation-morbide.html)
+- [1139 : descente-en-enfer](https://shinobi-rpg.ovh/1139/p1/descente-en-enfer.html)
+- [394 : fb-discussion-entre-chikara](https://shinobi-rpg.ovh/394/p1/fb-discussion-entre-chikara.html)
+- [443 : fb-un-nouveau-membre-pour-la-mission](https://shinobi-rpg.ovh/443/p1/fb-un-nouveau-membre-pour-la-mission.html)
+- [390 : l-acceptation-du-futur-disciple](https://shinobi-rpg.ovh/390/p1/l-acceptation-du-futur-disciple.html)
+- [442 : fb-recrutement-de-jin-uzumaki](https://shinobi-rpg.ovh/442/p1/fb-recrutement-de-jin-uzumaki.html)
+- [420 : depart-pour-le-tournoi-des-villages](https://shinobi-rpg.ovh/420/p1/depart-pour-le-tournoi-des-villages.html)
+- [370 : fb-chikara-et-uzumaki-au-resto-de-noui](https://shinobi-rpg.ovh/370/p1/fb-chikara-et-uzumaki-au-resto-de-noui.html)
+- [392 : fb-masao-j-ai-besoin-de-toi](https://shinobi-rpg.ovh/392/p1/fb-masao-j-ai-besoin-de-toi.html)
+- [377 : visite-guidee](https://shinobi-rpg.ovh/377/p1/visite-guidee.html)
+- [378 : fb-discussion-avec-le-kage](https://shinobi-rpg.ovh/378/p1/fb-discussion-avec-le-kage.html)
+- [368 : fb-rencontre-nocturne](https://shinobi-rpg.ovh/368/p1/fb-rencontre-nocturne.html)
+- [362 : rencontre-dans-le-centre-ville](https://shinobi-rpg.ovh/362/p1/rencontre-dans-le-centre-ville.html)
 
-### Miwaku Soshi
+### Miwaku Soshi (41 RP)
 
 - [3646 : clarte-derobee](https://shinobi-rpg.ovh/3646/p1/clarte-derobee.html)
 - [3658 : arrivee-dans-la-brume](https://shinobi-rpg.ovh/3658/p1/arrivee-dans-la-brume.html)
@@ -100,12 +208,41 @@ Liens directs issus des entrées des historiques (sans ancre de dernier message)
 - [2930 : this-is-the-law](https://shinobi-rpg.ovh/2930/p1/this-is-the-law.html)
 - [2914 : premier-recrutement](https://shinobi-rpg.ovh/2914/p1/premier-recrutement.html)
 - [2892 : message-code](https://shinobi-rpg.ovh/2892/p1/message-code.html)
+- [2658 : un-test-de-plus](https://shinobi-rpg.ovh/2658/p1/un-test-de-plus.html)
+- [2594 : pour-qui-sonne-le-glas](https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html)
+- [2447 : avant-l-escapade](https://shinobi-rpg.ovh/2447/p1/avant-l-escapade.html)
+- [2256 : une-petite-conversation](https://shinobi-rpg.ovh/2256/p1/une-petite-conversation.html)
+- [2261 : un-petit-travail-des-plus-legal](https://shinobi-rpg.ovh/2261/p1/un-petit-travail-des-plus-legal.html)
+- [2092 : l-auberge-de-la-derniere-nuit](https://shinobi-rpg.ovh/2092/p1/l-auberge-de-la-derniere-nuit.html)
+- [2218 : discussion-sans-langue-de-bois](https://shinobi-rpg.ovh/2218/p1/discussion-sans-langue-de-bois.html)
+- [2178 : acquisition-forcee](https://shinobi-rpg.ovh/2178/p1/acquisition-forcee.html)
+- [2215 : entretien-inopine](https://shinobi-rpg.ovh/2215/p1/entretien-inopine.html)
+- [1934 : sans-racines](https://shinobi-rpg.ovh/1934/p1/sans-racines.html)
+- [2059 : l-equipe-de-la-nouvelle-lune](https://shinobi-rpg.ovh/2059/p1/l-equipe-de-la-nouvelle-lune.html)
+- [2001 : la-boite-a-secret](https://shinobi-rpg.ovh/2001/p1/la-boite-a-secret.html)
+- [1947 : un-echange-instructif](https://shinobi-rpg.ovh/1947/p1/un-echange-instructif.html)
+- [1752 : plus-une-eleve](https://shinobi-rpg.ovh/1752/p1/plus-une-eleve.html)
+- [1745 : aujourd-hui-ca-sera-plus-doux](https://shinobi-rpg.ovh/1745/p1/aujourd-hui-ca-sera-plus-doux.html)
+- [1526 : entrainement-nocturne](https://shinobi-rpg.ovh/1526/p1/entrainement-nocturne.html)
+- [1702 : retour-aux-affaires](https://shinobi-rpg.ovh/1702/p1/retour-aux-affaires.html)
+- [1674 : convalescence-en-bonne-compagnie](https://shinobi-rpg.ovh/1674/p1/convalescence-en-bonne-compagnie.html)
+- [1638 : un-shinayaka-dans-l-arene](https://shinobi-rpg.ovh/1638/p1/un-shinayaka-dans-l-arene.html)
+- [1543 : nuit-d-ivresse](https://shinobi-rpg.ovh/1543/p1/nuit-d-ivresse.html)
+- [1458 : apprentissage-et-cafard](https://shinobi-rpg.ovh/1458/p1/apprentissage-et-cafard.html)
+- [1496 : casino-oui-mais-royale](https://shinobi-rpg.ovh/1496/p1/casino-oui-mais-royale.html)
+- [1425 : une-requete-particuliere](https://shinobi-rpg.ovh/1425/p1/une-requete-particuliere.html)
+- [1448 : fb-la-chasse](https://shinobi-rpg.ovh/1448/p1/fb-la-chasse.html)
+- [1438 : la-filature-du-peril](https://shinobi-rpg.ovh/1438/p1/la-filature-du-peril.html)
+- [1409 : fb-cameleon-et-singe](https://shinobi-rpg.ovh/1409/p1/fb-cameleon-et-singe.html)
+- [1421 : amitie-naissante](https://shinobi-rpg.ovh/1421/p1/amitie-naissante.html)
+- [1412 : tu-as-demande-de-l-action](https://shinobi-rpg.ovh/1412/p1/tu-as-demande-de-l-action.html)
+- [1404 : diner-entre-collegues](https://shinobi-rpg.ovh/1404/p1/diner-entre-collegues.html)
 
-### Hattori Haru
+### Hattori Haru (1 RP)
 
 - [3600 : -dans-la-tete-des-enfants](https://shinobi-rpg.ovh/3600/p1/-dans-la-tete-des-enfants.html)
 
-### Kuromoku Tomohiko
+### Kuromoku Tomohiko (31 RP)
 
 - [3625 : la-vraie-nature](https://shinobi-rpg.ovh/3625/p1/la-vraie-nature.html)
 - [3607 : l-appel-de-mere-nature](https://shinobi-rpg.ovh/3607/p1/l-appel-de-mere-nature.html)
@@ -119,8 +256,27 @@ Liens directs issus des entrées des historiques (sans ancre de dernier message)
 - [3019 : methode-desesperee](https://shinobi-rpg.ovh/3019/p1/methode-desesperee.html)
 - [2985 : a-l-abri-de-la-pluie](https://shinobi-rpg.ovh/2985/p1/a-l-abri-de-la-pluie.html)
 - [2902 : sur-les-traces-de-salomon](https://shinobi-rpg.ovh/2902/p1/sur-les-traces-de-salomon.html)
+- [2578 : un-depart-anticipe](https://shinobi-rpg.ovh/2578/p1/un-depart-anticipe.html)
+- [2305 : apaiser-les-ames-oubliees-libre](https://shinobi-rpg.ovh/2305/p1/apaiser-les-ames-oubliees-libre.html)
+- [2003 : qu-est-ce-qu-un-bon-kirishitan](https://shinobi-rpg.ovh/2003/p1/qu-est-ce-qu-un-bon-kirishitan.html)
+- [1809 : besoin-de-trouver-un-but](https://shinobi-rpg.ovh/1809/p1/besoin-de-trouver-un-but.html)
+- [1480 : une-apres-midi-off](https://shinobi-rpg.ovh/1480/p1/une-apres-midi-off.html)
+- [1487 : l-enfant-fragile](https://shinobi-rpg.ovh/1487/p1/l-enfant-fragile.html)
+- [1478 : marre-d-etre-enfermee](https://shinobi-rpg.ovh/1478/p1/marre-d-etre-enfermee.html)
+- [1350 : decouverte-d-un-temple](https://shinobi-rpg.ovh/1350/p1/decouverte-d-un-temple.html)
+- [1323 : baby-sitting-dans-les-ruines](https://shinobi-rpg.ovh/1323/p1/baby-sitting-dans-les-ruines.html)
+- [1310 : un-enfant-sur-le-terrain-libre](https://shinobi-rpg.ovh/1310/p1/un-enfant-sur-le-terrain-libre.html)
+- [1271 : rencontre-avec-le-soldat-de-l-eden](https://shinobi-rpg.ovh/1271/p1/rencontre-avec-le-soldat-de-l-eden.html)
+- [1254 : les-iwajins-a-konoha](https://shinobi-rpg.ovh/1254/p1/les-iwajins-a-konoha.html)
+- [1246 : un-entrainement-de-plus](https://shinobi-rpg.ovh/1246/p1/un-entrainement-de-plus.html)
+- [1210 : coup-de-pouce](https://shinobi-rpg.ovh/1210/p1/coup-de-pouce.html)
+- [1211 : un-nouveau-eleve](https://shinobi-rpg.ovh/1211/p1/un-nouveau-eleve.html)
+- [973 : la-demeure-de-hakizura](https://shinobi-rpg.ovh/973/p1/la-demeure-de-hakizura.html)
+- [914 : un-pour-tous-et-tous-pour-un](https://shinobi-rpg.ovh/914/p1/un-pour-tous-et-tous-pour-un.html)
+- [938 : rencontre-inopinee](https://shinobi-rpg.ovh/938/p1/rencontre-inopinee.html)
+- [857 : le-trio-de-l-avenir](https://shinobi-rpg.ovh/857/p1/le-trio-de-l-avenir.html)
 
-### Kitto Kotaro
+### Kitto Kotaro (80 RP)
 
 - [3655 : fuite-et-revelation](https://shinobi-rpg.ovh/3655/p1/fuite-et-revelation.html)
 - [3602 : le-pietre-jardinier](https://shinobi-rpg.ovh/3602/p1/le-pietre-jardinier.html)
@@ -134,8 +290,76 @@ Liens directs issus des entrées des historiques (sans ancre de dernier message)
 - [3217 : on-a-vite-soif-ici-dis-donc](https://shinobi-rpg.ovh/3217/p1/on-a-vite-soif-ici-dis-donc.html)
 - [3209 : traque-dans-le-desert](https://shinobi-rpg.ovh/3209/p1/traque-dans-le-desert.html)
 - [3176 : depart-pour-le-desert](https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html)
+- [3080 : resurgence](https://shinobi-rpg.ovh/3080/p1/resurgence.html)
+- [3060 : entrainement-matinal](https://shinobi-rpg.ovh/3060/p1/entrainement-matinal.html)
+- [2716 : nouvelle-priere-nocturne](https://shinobi-rpg.ovh/2716/p1/nouvelle-priere-nocturne.html)
+- [2915 : soucis-hierarchique](https://shinobi-rpg.ovh/2915/p1/soucis-hierarchique.html)
+- [2929 : interception-d-un-ancien-hokage](https://shinobi-rpg.ovh/2929/p1/interception-d-un-ancien-hokage.html)
+- [2800 : une-page-ce-tourne](https://shinobi-rpg.ovh/2800/p1/une-page-ce-tourne.html)
+- [2737 : excusez-nous-nous-voulons-passer](https://shinobi-rpg.ovh/2737/p1/excusez-nous-nous-voulons-passer.html)
+- [2810 : ceux-qui-restent](https://shinobi-rpg.ovh/2810/p1/ceux-qui-restent.html)
+- [2635 : visite-medicale](https://shinobi-rpg.ovh/2635/p1/visite-medicale.html)
+- [2374 : l-invitation-du-kitto-dono](https://shinobi-rpg.ovh/2374/p1/l-invitation-du-kitto-dono.html)
+- [2527 : marathon-ninja-rp-solo-libre](https://shinobi-rpg.ovh/2527/p1/marathon-ninja-rp-solo-libre.html)
+- [2572 : la-demission](https://shinobi-rpg.ovh/2572/p1/la-demission.html)
+- [2170 : un-vent-de-changement-with-sannae](https://shinobi-rpg.ovh/2170/p1/un-vent-de-changement-with-sannae.html)
+- [2377 : un-retour-inapproprie](https://shinobi-rpg.ovh/2377/p1/un-retour-inapproprie.html)
+- [2393 : grand-depart](https://shinobi-rpg.ovh/2393/p1/grand-depart.html)
+- [2227 : le-vieux-con-et-la-jeunesse](https://shinobi-rpg.ovh/2227/p1/le-vieux-con-et-la-jeunesse.html)
+- [2211 : le-vieux-con-et-la-jeunesse](https://shinobi-rpg.ovh/2211/p1/le-vieux-con-et-la-jeunesse.html)
+- [2142 : un-choix](https://shinobi-rpg.ovh/2142/p1/un-choix.html)
+- [2091 : amis-ou-ennemis](https://shinobi-rpg.ovh/2091/p1/amis-ou-ennemis.html)
+- [2098 : retour-des-terres-arides](https://shinobi-rpg.ovh/2098/p1/retour-des-terres-arides.html)
+- [1788 : devenir-et-debats-du-clan-kitto](https://shinobi-rpg.ovh/1788/p1/devenir-et-debats-du-clan-kitto.html)
+- [1912 : discussion-autour-d-un-sake](https://shinobi-rpg.ovh/1912/p1/discussion-autour-d-un-sake.html)
+- [1834 : retour-en-cellule](https://shinobi-rpg.ovh/1834/p1/retour-en-cellule.html)
+- [1880 : l-operation-zero](https://shinobi-rpg.ovh/1880/p1/l-operation-zero.html)
+- [1823 : la-fin-de-la-4eme-republique](https://shinobi-rpg.ovh/1823/p1/la-fin-de-la-4eme-republique.html)
+- [1762 : l-operation-trompe-la-mort](https://shinobi-rpg.ovh/1762/p1/l-operation-trompe-la-mort.html)
+- [1626 : les-maitres-des-ombres-de-konoha](https://shinobi-rpg.ovh/1626/p1/les-maitres-des-ombres-de-konoha.html)
+- [1631 : introspection](https://shinobi-rpg.ovh/1631/p1/introspection.html)
+- [1507 : trouver-un-but](https://shinobi-rpg.ovh/1507/p1/trouver-un-but.html)
+- [1175 : priere-nocturne](https://shinobi-rpg.ovh/1175/p1/priere-nocturne.html)
+- [1466 : tester-ces-limites](https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html)
+- [1459 : un-demi-succes](https://shinobi-rpg.ovh/1459/p1/un-demi-succes.html)
+- [1435 : le-cas-jin](https://shinobi-rpg.ovh/1435/p1/le-cas-jin.html)
+- [1433 : mise-en-place-d-abri](https://shinobi-rpg.ovh/1433/p1/mise-en-place-d-abri.html)
+- [1419 : conseil-de-defense](https://shinobi-rpg.ovh/1419/p1/conseil-de-defense.html)
+- [1392 : une-soif-impossible-a-etancher](https://shinobi-rpg.ovh/1392/p1/une-soif-impossible-a-etancher.html)
+- [1414 : retrouvailles-et-danger](https://shinobi-rpg.ovh/1414/p1/retrouvailles-et-danger.html)
+- [1398 : une-derniere-mission](https://shinobi-rpg.ovh/1398/p1/une-derniere-mission.html)
+- [1355 : amour-lumiere-et-enquete](https://shinobi-rpg.ovh/1355/p1/amour-lumiere-et-enquete.html)
+- [1340 : nouvelle-recrue-chikara-eri](https://shinobi-rpg.ovh/1340/p1/nouvelle-recrue-chikara-eri.html)
+- [1318 : le-dernier-kitto](https://shinobi-rpg.ovh/1318/p1/le-dernier-kitto.html)
+- [1270 : une-nouvelle-tete](https://shinobi-rpg.ovh/1270/p1/une-nouvelle-tete.html)
+- [1272 : combat-n-1-imawara-vs-kotaro](https://shinobi-rpg.ovh/1272/p1/combat-n-1-imawara-vs-kotaro.html)
+- [1254 : les-iwajins-a-konoha](https://shinobi-rpg.ovh/1254/p1/les-iwajins-a-konoha.html)
+- [1191 : hopital-soin-et-question](https://shinobi-rpg.ovh/1191/p1/hopital-soin-et-question.html)
+- [1148 : par-simple-curiosite](https://shinobi-rpg.ovh/1148/p1/par-simple-curiosite.html)
+- [1061 : entrainement-preparatoire](https://shinobi-rpg.ovh/1061/p1/entrainement-preparatoire.html)
+- [1125 : retour-de-la-capture-kotaro-seijuro-et-bok](https://shinobi-rpg.ovh/1125/p1/retour-de-la-capture-kotaro-seijuro-et-bok.html)
+- [978 : rencontre-imprevue](https://shinobi-rpg.ovh/978/p1/rencontre-imprevue.html)
+- [1044 : rencontre-autour-d-un-bol](https://shinobi-rpg.ovh/1044/p1/rencontre-autour-d-un-bol.html)
+- [1057 : chez-un-roux](https://shinobi-rpg.ovh/1057/p1/chez-un-roux.html)
+- [879 : poursuite-de-l-aventure](https://shinobi-rpg.ovh/879/p1/poursuite-de-l-aventure.html)
+- [953 : mission-improvisee-mythe-ou-realite](https://shinobi-rpg.ovh/953/p1/mission-improvisee-mythe-ou-realite.html)
+- [875 : la-stele-des-trahis](https://shinobi-rpg.ovh/875/p1/la-stele-des-trahis.html)
+- [928 : rencontre-avec-un-rival](https://shinobi-rpg.ovh/928/p1/rencontre-avec-un-rival.html)
+- [846 : contribution](https://shinobi-rpg.ovh/846/p1/contribution.html)
+- [859 : s-entrainer](https://shinobi-rpg.ovh/859/p1/s-entrainer.html)
+- [904 : a-l-aube-d-une-nouvelle-ere](https://shinobi-rpg.ovh/904/p1/a-l-aube-d-une-nouvelle-ere.html)
+- [820 : investiture-important-ouvert](https://shinobi-rpg.ovh/820/p1/investiture-important-ouvert.html)
+- [702 : encore-un-kitto](https://shinobi-rpg.ovh/702/p1/encore-un-kitto.html)
+- [731 : retablir-l-equilibre-des-clans](https://shinobi-rpg.ovh/731/p1/retablir-l-equilibre-des-clans.html)
+- [669 : reunion-de-la-section-eda](https://shinobi-rpg.ovh/669/p1/reunion-de-la-section-eda.html)
+- [621 : fb-l-academie-pour-tous](https://shinobi-rpg.ovh/621/p1/fb-l-academie-pour-tous.html)
+- [623 : entrainement-avec-kotaro](https://shinobi-rpg.ovh/623/p1/entrainement-avec-kotaro.html)
+- [628 : la-ou-le-fer-rencontre-le-feu-pv](https://shinobi-rpg.ovh/628/p1/la-ou-le-fer-rencontre-le-feu-pv.html)
+- [349 : les-flammes-de-l-enfer](https://shinobi-rpg.ovh/349/p1/les-flammes-de-l-enfer.html)
+- [217 : fb-konoha-annonce](https://shinobi-rpg.ovh/217/p1/fb-konoha-annonce.html)
+- [162 : retour-chez-soi](https://shinobi-rpg.ovh/162/p1/retour-chez-soi.html)
 
-### Sekken Shōnin
+### Sekken Shōnin (28 RP)
 
 - [3620 : le-reveil-de-natsumi](https://shinobi-rpg.ovh/3620/p1/le-reveil-de-natsumi.html)
 - [3608 : un-semblant-de-tranquillite](https://shinobi-rpg.ovh/3608/p1/un-semblant-de-tranquillite.html)
@@ -149,6 +373,22 @@ Liens directs issus des entrées des historiques (sans ancre de dernier message)
 - [3338 : un-periple-aux-milles-surprises](https://shinobi-rpg.ovh/3338/p1/un-periple-aux-milles-surprises.html)
 - [3236 : il-fut-un-temps](https://shinobi-rpg.ovh/3236/p1/il-fut-un-temps.html)
 - [3186 : sejour-a-tsuyo](https://shinobi-rpg.ovh/3186/p1/sejour-a-tsuyo.html)
+- [3089 : une-agreable-sensation-de-liberte](https://shinobi-rpg.ovh/3089/p1/une-agreable-sensation-de-liberte.html)
+- [2970 : la-belle-citadelle](https://shinobi-rpg.ovh/2970/p1/la-belle-citadelle.html)
+- [2936 : un-ongle-de-trop](https://shinobi-rpg.ovh/2936/p1/un-ongle-de-trop.html)
+- [2619 : elle-descends-du-chariot-a-cheval](https://shinobi-rpg.ovh/2619/p1/elle-descends-du-chariot-a-cheval.html)
+- [2824 : s-il-vous-plait-j-ai-besoin-d-aide](https://shinobi-rpg.ovh/2824/p1/s-il-vous-plait-j-ai-besoin-d-aide.html)
+- [2821 : un-message-a-passer](https://shinobi-rpg.ovh/2821/p1/un-message-a-passer.html)
+- [2727 : seuls-au-monde](https://shinobi-rpg.ovh/2727/p1/seuls-au-monde.html)
+- [2706 : la-belle-et-le-bakedoro](https://shinobi-rpg.ovh/2706/p1/la-belle-et-le-bakedoro.html)
+- [2715 : equitation-imprevue](https://shinobi-rpg.ovh/2715/p1/equitation-imprevue.html)
+- [2652 : festivites-unifiantes](https://shinobi-rpg.ovh/2652/p1/festivites-unifiantes.html)
+- [2626 : bouderie-sous-un-ciel-etoile](https://shinobi-rpg.ovh/2626/p1/bouderie-sous-un-ciel-etoile.html)
+- [2547 : un-chemin-vers-l-inconnu](https://shinobi-rpg.ovh/2547/p1/un-chemin-vers-l-inconnu.html)
+- [2568 : timidite-d-ete](https://shinobi-rpg.ovh/2568/p1/timidite-d-ete.html)
+- [2552 : naissance](https://shinobi-rpg.ovh/2552/p1/naissance.html)
+- [2533 : la-proie-et-le-chasseur](https://shinobi-rpg.ovh/2533/p1/la-proie-et-le-chasseur.html)
+- [2508 : a-l-aventure-compagnon-libre](https://shinobi-rpg.ovh/2508/p1/a-l-aventure-compagnon-libre.html)
 
 ## RP bloqués lors de la tentative précédente (à retester après inventaire)
 
