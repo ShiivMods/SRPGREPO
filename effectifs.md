@@ -8,22 +8,24 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 
 | Périmètre | Analysés | En attente | Total |
 | --- | ---: | ---: | ---: |
-| Effectif actif initial | 13 | 18 | 31 |
+| Effectif actif initial | 17 | 14 | 31 |
 | Personnages hors effectif initial avec analyse archivée | 5 | | 5 |
 | Personnages étudiés en conversation, non archivés | 2 | | 2 |
-| Personnages mentionnés à étudier (hors effectif actif) | 0 | 178 | 178 |
+| Personnages mentionnés à étudier (hors effectif actif) | 0 | 177 | 177 |
 
-**18 analyses individuelles archivées ; 20 personnages étudiés en comptant les deux études non archivées.** Une analyse archivée peut rester provisoire ou partielle : les limites sont précisées dans les fichiers liés.
+**22 analyses individuelles archivées ; 24 personnages étudiés en comptant les deux études non archivées.** Parmi les 14 actifs encore en attente : 9 études partielles, 2 dossiers documentaires insuffisants et 3 sources bloquées. Ces fiches ne sont pas comptées comme analyses achevées. Une analyse archivée peut rester provisoire ou partielle : les limites sont précisées dans les fichiers liés.
 
 ## 1. Personnages déjà analysés
 
-### Effectif actif (13/31)
+### Effectif actif (17/31)
 
 #### Empire
 
 - [x] [Kitto Kyoko](analyses/personnages/kitto-kyoko.md)
 - [x] [Miwaku Kohana](analyses/personnages/miwaku-kohana.md)
 - [x] [Mikito Tan / Kitto Nami](analyses/personnages/kitto-nami-mikito-tan.md)
+
+- [x] [Chikara Sora](analyses/personnages/chikara-sora.md) (provisoire)
 
 #### Rébellion
 
@@ -32,6 +34,8 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 - [x] [Kitto Eiko](analyses/personnages/kitto-eiko.md)
 - [x] [Uzumaki Miyuka (gen)](analyses/personnages/uzumaki-miyuka.md)
 - [x] [Chikara Heiwa](analyses/personnages/chikara-heiwa.md)
+
+- [x] [Kitto Ichihime (irou)](analyses/personnages/kitto-ichihime.md) (provisoire)
 
 #### Kumo
 
@@ -43,6 +47,10 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 - [x] [Kaguya Kaiya](analyses/personnages/kaguya-kaiya.md)
 - [x] [Kaguya Emi](analyses/personnages/kaguya-emi.md)
 - [x] [Red / Red Monkey / Kitaï / Saru](analyses/personnages/red-monkey.md)
+
+- [x] [Gaikotsu Hiro](analyses/personnages/gaikotsu-hiro.md) (provisoire)
+
+- [x] [Gaikotsu Genji](analyses/personnages/gaikotsu-genji.md) (provisoire)
 
 ### Hors effectif actif, analyses archivées (5)
 
@@ -59,41 +67,37 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 
 ## 2. Personnages en attente d'analyse
 
-### A. Effectif actif initial (18/31)
+### A. Effectif actif initial (14/31)
 
 #### Empire
 
-- [ ] Chikara Shirona
-- [ ] Chikara Sora
-- [ ] Gaikotsu Mai
-- [ ] L’Empereur
+- [ ] [Chikara Shirona](analyses/en-cours/chikara-shirona.md) : étude partielle
+- [ ] [Gaikotsu Mai](analyses/en-cours/gaikotsu-mai.md) : étude partielle
+- [ ] [L’Empereur / Hidetakadan Borodari](analyses/en-cours/hidetakadan-borodari.md) : étude partielle
 
 #### Rébellion
 
-- [ ] Kaguya Inoiya
-- [ ] Chikara Seishiro
-- [ ] Kitto Ichihime (irou)
+- [ ] [Kaguya Inoiya](analyses/en-cours/kaguya-inoiya.md) : étude partielle
+- [ ] [Chikara Seishiro](analyses/en-cours/chikara-seishiro.md) : étude partielle
 
 #### Kumo
 
-- [ ] Miwaku Soshi
-- [ ] Hattori Haru
+- [ ] [Miwaku Soshi](analyses/en-cours/miwaku-soshi.md) : étude partielle
+- [ ] [Hattori Haru](analyses/en-cours/hattori-haru.md) : étude partielle
 
 #### Civils
 
-- [ ] Kirishitan Tomohiko
-- [ ] Gaikotsu Hiro
-- [ ] Kaguya Yasuke
-- [ ] Kitto Kotaro
-- [ ] Uzumaki Akuma
-- [ ] Gaikotsu Genji
-- [ ] Miwaku Fuu
-- [ ] Sekken Shonin
-- [ ] Shinayaka Junko
+- [ ] [Kirishitan Tomohiko / Kuromoku Tomohiko](analyses/en-cours/kirishitan-tomohiko.md) : étude partielle
+- [ ] [Kaguya Yasuke](analyses/en-cours/kaguya-yasuke.md) : sources bloquées
+- [ ] [Kitto Kotaro](analyses/en-cours/kitto-kotaro.md) : étude partielle
+- [ ] [Uzumaki Akuma](analyses/en-cours/uzumaki-akuma.md) : sources bloquées
+- [ ] [Miwaku Fuu](analyses/en-cours/miwaku-fuu.md) : sources bloquées
+- [ ] [Sekken Shōnin](analyses/en-cours/sekken-shonin.md) : documentation insuffisante
+- [ ] [Shinayaka Junko](analyses/en-cours/shinayaka-junko.md) : documentation insuffisante
 
 ### B. Personnages mentionnés dans les RP et analyses (hors effectif actif)
 
-Recensement des personnages nommés dans les 18 analyses archivées et quelques études complémentaires déjà discutées. Les groupes ci-dessous correspondent à une analyse de référence où le personnage apparaît, et non à sa faction ou à son importance. Un nom n'apparaît qu'une fois ; les personnages actifs et déjà étudiés sont exclus. Les prénoms isolés sont conservés lorsqu'un nom complet n'est pas établi. Les titres ou entités individualisées sont conservés lorsqu'ils font l'objet d'une intrigue ; les objets, techniques, lieux, clans collectifs et personnages anonymes sans intrigue propre sont exclus. Des homonymies et identités restent à vérifier avant toute étude. Ce registre ne garantit pas l'exhaustivité de tous les RP originaux non relus.
+Recensement initial des personnages nommés dans les 18 analyses archivées et quelques études complémentaires déjà discutées. Les groupes ci-dessous correspondent à une analyse de référence où le personnage apparaît, et non à sa faction ou à son importance. Un nom n'apparaît qu'une fois ; les personnages actifs et déjà étudiés sont exclus. Les prénoms isolés sont conservés lorsqu'un nom complet n'est pas établi. Les titres ou entités individualisées sont conservés lorsqu'ils font l'objet d'une intrigue ; les objets, techniques, lieux, clans collectifs et personnages anonymes sans intrigue propre sont exclus. Des homonymies et identités restent à vérifier avant toute étude. Ce registre ne garantit pas l'exhaustivité de tous les RP originaux non relus.
 
 #### Étude commencée, à reprendre
 
@@ -186,7 +190,6 @@ Recensement des personnages nommés dans les 18 analyses archivées et quelques 
 - [ ] Konton
 - [ ] Saikopasu
 - [ ] Kagero
-- [ ] Borodari
 - [ ] Yūhei
 
 #### Mentions dans l'analyse de Shina
@@ -326,6 +329,7 @@ Recensement des personnages nommés dans les 18 analyses archivées et quelques 
 
 ## Règles de mise à jour
 
+- Les fiches sous `analyses/en-cours/` ne constituent pas une analyse achevée ; ne cocher que lorsque les sources permettent une étude individuelle suffisante.
 - Après une étude, déplacer le personnage vers la section 1 et lier son fichier Markdown s'il est archivé.
 - Une simple mention, une lecture partielle ou une relation étudiée depuis le point de vue d'un autre personnage ne vaut pas analyse individuelle achevée.
 - Préserver l'effectif actif de référence à 31, sauf décision explicite de le modifier.
