@@ -2,8 +2,12 @@
 
 2 décembre 2026. Premier lot, non exhaustif. 40 sujets distincts dont la première page a renvoyé une erreur lors du contrôle actuel. Pour Kano, Yasuke et Fuu, les deux variantes du domaine ont échoué ; pour les dix autres, la variante sans www a été retestée aujourd'hui. L'erreur de notre outil ne signifie pas que le forum est indisponible pour l'utilisateur. Enregistrer toutes les pages du RP lorsque possible, pas seulement la première. Les autres sujets du registre n'ont pas tous été testés.
 
+## Test de récupération authentifiée
+
+Le HTML transmis par l'auteur pour le sujet 3644 contient la page connectée et un message de Sekken Kano. L'export est réussi ; la cause précise des erreurs de notre accès non authentifié n'est pas démontrée. Le HTML brut contient des données de compte et n'est pas publié. L'export groupé local sera limité aux messages RP, titres, métadonnées narratives et identifiants de sujets/messages.
+
 ## Sekken Kano (15, dont sujets partagés avec Shōnin)
-- [ ] [An 1 : Après l'apocalypse](https://shinobi-rpg.ovh/3644/p1/apres-l-apocalypse.html)
+- [x] [An 1 : Après l'apocalypse](https://shinobi-rpg.ovh/3644/p1/apres-l-apocalypse.html) : export authentifié reçu et vérifié (1 message).
 - [ ] [An 0 : La silhouette de l'homme au sabre](https://shinobi-rpg.ovh/3552/p1/la-silhouette-de-l-homme-au-sabre.html)
 - [ ] [An 0 : Vestige d'un monde](https://shinobi-rpg.ovh/3570/p1/vestige-d-un-monde.html)
 - [ ] [An 0 : Awa Heiwa, La terre promise](https://shinobi-rpg.ovh/3503/p1/awa-heiwa-la-terre-promise.html)
