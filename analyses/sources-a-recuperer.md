@@ -1,6 +1,6 @@
 # Sources à récupérer : effectif actif
 
-Mise à jour : 2 décembre 2026. Fusion des deux ZIP transmis : 33 pages, 9 historiques complets, 337 entrées et 323 sujets distincts (dédoublonnage par identifiant de sujet). Pagination vérifiée dans le HTML, indépendamment des noms des fichiers. Les quatre derniers index ont été retestés avec et sans www, sans succès. Ne pas reprendre les RP individuels avant d'avoir complété les historiques, conformément à la demande de l'utilisateur.
+Mise à jour : 2 décembre 2026. Fusion des trois ZIP transmis : 38 pages, 13 historiques complets, 379 entrées et 361 sujets distincts (dédoublonnage par identifiant de sujet). Pagination vérifiée dans le HTML. Trois personnages complémentaires prioritaires ajoutés : Hattori Rin, Hattori Chizue et Sekken Kano. Les deux premiers historiques sont accessibles en ligne ; le troisième reste bloqué. La vérification individuelle des RP est reportée jusqu'à la fin de la collecte, conformément à la demande de l'utilisateur.
 
 ## Historiques : état de collecte
 
@@ -15,14 +15,14 @@ Mise à jour : 2 décembre 2026. Fusion des deux ZIP transmis : 33 pages, 9 hist
 | Kuromoku Tomohiko | [Profil](https://shinobi-rpg.ovh/profil-409) | 3/3 | 31 | Complet |
 | Kitto Kotaro | [Profil](https://shinobi-rpg.ovh/profil-152) | 7/7 | 80 | Complet |
 | Sekken Shōnin | [Profil](https://shinobi-rpg.ovh/profil-1363) | 3/3 | 28 | Complet |
-| Kaguya Yasuke | [Profil](https://shinobi-rpg.ovh/profil-1492) | Aucune | ? | [Page 1](https://shinobi-rpg.ovh/topics/1492) puis pagination à vérifier |
-| Uzumaki Akuma | [Profil](https://shinobi-rpg.ovh/profil-1005) | Aucune | ? | [Page 1](https://shinobi-rpg.ovh/topics/1005) puis pagination à vérifier |
-| Miwaku Fuu | [Profil](https://shinobi-rpg.ovh/profil-1498) | Aucune | ? | [Page 1](https://shinobi-rpg.ovh/topics/1498) puis pagination à vérifier |
-| Shinayaka Junko | [Profil](https://shinobi-rpg.ovh/profil-1440) | Aucune | ? | [Page 1](https://shinobi-rpg.ovh/topics/1440) puis pagination à vérifier |
+| Kaguya Yasuke | [Profil](https://shinobi-rpg.ovh/profil-1492) | 1/1 | 9 | Complet |
+| Uzumaki Akuma | [Profil](https://shinobi-rpg.ovh/profil-1005) | 2/2 | 15 | Complet |
+| Miwaku Fuu | [Profil](https://shinobi-rpg.ovh/profil-1498) | 1/1 | 6 | Complet |
+| Shinayaka Junko | [Profil](https://shinobi-rpg.ovh/profil-1440) | 1/1 | 12 | Complet |
 
-Les profils HTML ne sont pas inclus dans les deux ZIP. Les quatre historiques restants ont une pagination inconnue. Les 323 RP recensés ne sont pas une liste de RP bloqués : leur accessibilité doit être testée après collecte complète.
+Les profils HTML ne sont pas inclus dans les ZIP. Les 361 sujets recensés pour les 13 personnages initiaux ne constituent pas une liste de RP bloqués. Leur accessibilité reste à tester.
 
-## Inventaire des neuf historiques complets
+## Inventaire des treize historiques complets
 
 Liens directs issus des entrées HTML, ramenés à la première page du sujet. Titres représentés par les slugs. Les sujets communs figurent dans chaque historique concerné. Aucun test individuel supplémentaire à ce stade.
 
@@ -389,6 +389,108 @@ Liens directs issus des entrées HTML, ramenés à la première page du sujet. T
 - [2552 : naissance](https://shinobi-rpg.ovh/2552/p1/naissance.html)
 - [2533 : la-proie-et-le-chasseur](https://shinobi-rpg.ovh/2533/p1/la-proie-et-le-chasseur.html)
 - [2508 : a-l-aventure-compagnon-libre](https://shinobi-rpg.ovh/2508/p1/a-l-aventure-compagnon-libre.html)
+
+### Kaguya Yasuke (9 RP)
+
+- [An 0 : Traque & Cataclysme](https://shinobi-rpg.ovh/3595/p1/traque-cataclysme.html)
+- [An 0 : Un départ pressé](https://shinobi-rpg.ovh/3507/p1/un-depart-presse.html)
+- [An 0 : Suivre les pas de Mariko-sama](https://shinobi-rpg.ovh/3392/p1/suivre-les-pas-de-mariko-sama.html)
+- [An -2 : Enfin à la maison !](https://shinobi-rpg.ovh/3345/p1/enfin-a-la-maison.html)
+- [An -2 : Liberté ?](https://shinobi-rpg.ovh/3313/p1/liberte.html)
+- [An -4 : Le jour des réponses](https://shinobi-rpg.ovh/3276/p1/le-jour-des-reponses.html)
+- [An -7 : Tekunoroji, une ville multiculturelle...](https://shinobi-rpg.ovh/3255/p1/tekunoroji-une-ville-multiculturelle.html)
+- [An -9 : Arrivée à la ville du centre.](https://shinobi-rpg.ovh/3170/p1/arrivee-a-la-ville-du-centre.html)
+- [An -9 : Pendant que la guerre fait rage...](https://shinobi-rpg.ovh/3119/p1/pendant-que-la-guerre-fait-rage.html)
+
+### Uzumaki Akuma (15 RP)
+
+- [An 8 : Fuite et révélation](https://shinobi-rpg.ovh/3655/p1/fuite-et-revelation.html)
+- [An 6 : Le piètre jardinier](https://shinobi-rpg.ovh/3602/p1/le-pietre-jardinier.html)
+- [An -3 : À l'autre bout du Yuukan...](https://shinobi-rpg.ovh/3222/p1/a-l-autre-bout-du-yuukan.html)
+- [An -4 : Un nouveau départ](https://shinobi-rpg.ovh/3189/p1/un-nouveau-depart.html)
+- [An -4 : L'ancienne terreur de Konoha...](https://shinobi-rpg.ovh/3041/p1/l-ancienne-terreur-de-konoha.html)
+- [An -4 : En amarrage Momo !](https://shinobi-rpg.ovh/3035/p1/en-amarrage-momo.html)
+- [An -26 : Chasse au diable](https://shinobi-rpg.ovh/2983/p1/chasse-au-diable.html)
+- [An -4 : Le diable frappe à ma porte](https://shinobi-rpg.ovh/2894/p1/le-diable-frappe-a-ma-porte.html)
+- [An -13 : Numéro 3](https://shinobi-rpg.ovh/2224/p1/numero-3.html)
+- [An -5 : L'émergence d'une menace](https://shinobi-rpg.ovh/2329/p1/l-emergence-d-une-menace.html)
+- [An -5 : La renaissance.](https://shinobi-rpg.ovh/2323/p1/la-renaissance.html)
+- [An -5 : Recherche incessante[suite]](https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html)
+- [An -5 : Recherche incessante](https://shinobi-rpg.ovh/2213/p1/recherche-incessante.html)
+- [An -12 : L'arme ultime](https://shinobi-rpg.ovh/1844/p1/l-arme-ultime.html)
+- [An -5 : Le visage du mal](https://shinobi-rpg.ovh/1770/p1/le-visage-du-mal.html)
+
+### Miwaku Fuu (6 RP)
+
+- [An 0 : Princesse et chevalier fidèle](https://shinobi-rpg.ovh/3554/p1/princesse-et-chevalier-fidele.html)
+- [An 0 : L'évadée, retrouvée](https://shinobi-rpg.ovh/3402/p1/l-evadee-retrouvee.html)
+- [An -3 : Hypnose et destinée](https://shinobi-rpg.ovh/3346/p1/hypnose-et-destinee.html)
+- [An -4 : Il est passer par ici !](https://shinobi-rpg.ovh/3141/p1/il-est-passer-par-ici.html)
+- [An -4 : Au delà des montagnes enneigées](https://shinobi-rpg.ovh/3049/p1/au-dela-des-montagnes-enneigees.html)
+- [An -4 : La potence](https://shinobi-rpg.ovh/2987/p1/la-potence.html)
+
+### Shinayaka Junko (12 RP)
+
+- [An 0 : Princesse et chevalier fidèle](https://shinobi-rpg.ovh/3554/p1/princesse-et-chevalier-fidele.html)
+- [An 0 : L'évadée, retrouvée](https://shinobi-rpg.ovh/3402/p1/l-evadee-retrouvee.html)
+- [An -3 : L'ultime confrontation](https://shinobi-rpg.ovh/3260/p1/l-ultime-confrontation.html)
+- [An -3 : Un conflit d'hier...](https://shinobi-rpg.ovh/3245/p1/un-conflit-d-hier.html)
+- [An -16 : Souvenir au goût de cendre](https://shinobi-rpg.ovh/3102/p1/souvenir-au-gout-de-cendre.html)
+- [An -4 : Pensées et attaques millimétrées](https://shinobi-rpg.ovh/3044/p1/pensees-et-attaques-millimetrees.html)
+- [An -4 : Début des recherches](https://shinobi-rpg.ovh/2965/p1/debut-des-recherches.html)
+- [An -5 : Un voyage périlleux...](https://shinobi-rpg.ovh/3027/p1/un-voyage-perilleux.html)
+- [An -4 : Un effort sans réconfort](https://shinobi-rpg.ovh/2955/p1/un-effort-sans-reconfort.html)
+- [An -4 : Survivre !](https://shinobi-rpg.ovh/2910/p1/survivre.html)
+- [An -4 : Un départ vers les îles](https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html)
+- [An -4 : L'avenir d'un clan oublié](https://shinobi-rpg.ovh/2799/p1/l-avenir-d-un-clan-oublie.html)
+
+## Personnages complémentaires prioritaires (3)
+
+| Personnage | Profil | Historique | Pages | RP |
+|---|---|---|---|---:|
+| Hattori Rin | [Profil](https://shinobi-rpg.ovh/profil/358/Hattori_Rin) | [Page 1](https://shinobi-rpg.ovh/topics/358), [page 2](https://shinobi-rpg.ovh/topics/358/2) | 2/2 (web) | 21 |
+| Hattori Chizue | [Profil](https://shinobi-rpg.ovh/profil-1263) | [Historique](https://shinobi-rpg.ovh/topics/1263) | 1/1 (web) | 6 |
+| Sekken Kano | [Profil](https://shinobi-rpg.ovh/profil/1542/Sekken_Kano) | [Historique à récupérer](https://shinobi-rpg.ovh/topics/1542) | Inconnu | ? |
+
+Le nom exact et l'identifiant de Sekken Kano sont confirmés par les liens de profil des HTML de Sekken Shōnin. Ne pas le confondre avec Chikara Kano (493). Le profil et l'index de Sekken Kano ont échoué avec et sans www. L'utilisateur doit seulement transmettre cet historique complet (toutes ses pages) avant le test des RP individuels.
+
+### Hattori Rin : titres recensés (21)
+
+Index page 1 :
+- An 0 : Les secrets de Ta
+- An 0 : Les murmures de l’ombre protectrice
+- An 0 : A la recherche d'un frère perdu
+- An -1 : Une enquête qui s'embourbe
+- An -4 : La traque de trop
+- An -1 : De la théorie à la pratique...
+- An 0 : En périphérie...
+- An -4 : Tanuk ?!
+- An -4 : À l'heure de la pause goûter
+- An -5 : Escapade montagneuse
+- An -5 : Retrouvailles entre Père et Fils
+- An -5 : On ne choisit pas sa famille.
+
+Index page 2 :
+- An -5 : Le retour d'un Prince
+- An -5 : Un serpent, un Tanuki et un enfant
+- An -5 : Tnuk tnuk. (La bête et l'enfant, la rencontre
+- An -5 : Tanuk-tanuk ! (Un ami pour la vie !)
+- An -5 : Aux abords de la rivière
+- An -5 : Retrouvaille en terre hostile
+- An -6 : L'ombre de l'héritier
+- An -7 : Entrainement en pleine nature
+- An -12 : La guerre !
+
+### Hattori Chizue : titres recensés (6)
+
+- An 8 : Un parfum de cerise
+- An 8 : Repas empirique
+- An 8 : Le poids de l’encre
+- An 0 : Un secret révélé ; Les dangers de l'Empire
+- An -5 : On ne choisit pas sa famille.
+- An -5 : Petite visite
+
+Les 27 entrées de Rin et Chizue ne sont pas ajoutées au total dédoublonné des 361 sujets avant rapprochement de leurs identifiants. Elles incluent au moins un sujet commun. Les RP individuels n'ont pas été relus lors de cette collecte.
 
 ## RP bloqués lors de la tentative précédente (à retester après inventaire)
 
