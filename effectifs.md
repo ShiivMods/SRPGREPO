@@ -8,16 +8,16 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 
 | Périmètre | Analysés | En attente | Total |
 | --- | ---: | ---: | ---: |
-| Effectif actif initial | 17 | 14 | 31 |
+| Effectif actif initial | 18 | 13 | 31 |
 | Personnages hors effectif initial avec analyse archivée | 5 | | 5 |
 | Personnages étudiés en conversation, non archivés | 2 | | 2 |
 | Personnages mentionnés à étudier (hors effectif actif) | 0 | 177 | 177 |
 
-**22 analyses individuelles archivées ; 24 personnages étudiés en comptant les deux études non archivées.** Parmi les 14 actifs encore en attente : 9 études partielles, 2 dossiers documentaires insuffisants et 3 sources bloquées. Ces fiches ne sont pas comptées comme analyses achevées. Une analyse archivée peut rester provisoire ou partielle : les limites sont précisées dans les fichiers liés.
+**23 analyses individuelles archivées ; 25 personnages étudiés en comptant les deux études non archivées.** Parmi les 13 actifs encore en attente : 8 études partielles, 2 dossiers documentaires insuffisants et 3 sources bloquées. [Liste des sources à récupérer](analyses/sources-a-recuperer.md). Ces fiches ne sont pas comptées comme analyses achevées. Une analyse archivée peut rester provisoire ou partielle : les limites sont précisées dans les fichiers liés.
 
 ## 1. Personnages déjà analysés
 
-### Effectif actif (17/31)
+### Effectif actif (18/31)
 
 #### Empire
 
@@ -26,6 +26,7 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 - [x] [Mikito Tan / Kitto Nami](analyses/personnages/kitto-nami-mikito-tan.md)
 
 - [x] [Chikara Sora](analyses/personnages/chikara-sora.md) (provisoire)
+- [x] [L’Empereur / Hidetakadan Borodari](analyses/personnages/hidetakadan-borodari.md) (provisoire)
 
 #### Rébellion
 
@@ -67,13 +68,12 @@ Ce fichier est le registre de suivi des personnages du SRPG. La liste active rep
 
 ## 2. Personnages en attente d'analyse
 
-### A. Effectif actif initial (14/31)
+### A. Effectif actif initial (13/31)
 
 #### Empire
 
 - [ ] [Chikara Shirona](analyses/en-cours/chikara-shirona.md) : étude partielle
 - [ ] [Gaikotsu Mai](analyses/en-cours/gaikotsu-mai.md) : étude partielle
-- [ ] [L’Empereur / Hidetakadan Borodari](analyses/en-cours/hidetakadan-borodari.md) : étude partielle
 
 #### Rébellion
 
